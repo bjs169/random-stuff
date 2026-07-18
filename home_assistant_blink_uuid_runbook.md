@@ -9,7 +9,7 @@ This procedure was successfully used on:
 - Home Assistant OS running as a Hyper-V VM
 - Home Assistant Core running in the normal HAOS `homeassistant` container
 - Terminal & SSH add-on available
-- Studio Code Server / VS Code available for safely editing `.storage`
+- VS Code available for safely editing `.storage` via SMB
 
 The same UUID must be used in both places:
 
